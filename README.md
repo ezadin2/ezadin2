@@ -36,16 +36,6 @@ I'm a full stack and Flutter developer who builds clean, user-friendly mobile an
 
 </div>
 
-## 🌟 Featured Projects
-
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| **[DinaMart E-commerce](https://aregenkibet.web.app/)** | Full e-commerce solution with a customer storefront and an [admin panel](https://adminpanel-bx43q6fid-ezadin-badrus-projects.vercel.app/). | ![Flutter](https://img.shields.io/badge/-Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Firebase](https://img.shields.io/badge/-Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) |
-| **[Portfolio Website](https://ezadin-badiru.vercel.app/)** | Modern, responsive portfolio showcasing my projects and skills. | ![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Tailwind](https://img.shields.io/badge/-Tailwind-06B6D4?style=flat-square&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/-Vite-646CFF?style=flat-square&logo=vite&logoColor=white) |
-| **[Group 19 Cyber Project](https://github.com/ezadin2/Group_19_cyber_Project)** | Cybersecurity project, my most-starred repository (⭐ 7). | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) |
-| **[Audio Player](https://github.com/ezadin2/Audio-player)** | Cross-platform audio player app. | ![Flutter](https://img.shields.io/badge/-Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Dart](https://img.shields.io/badge/-Dart-0175C2?style=flat-square&logo=dart&logoColor=white) |
-| **[Library Management System](https://github.com/ezadin2/Library-management-system)** | Library management application (⭐ 6). | ![C#](https://img.shields.io/badge/-C%23-512BD4?style=flat-square&logo=csharp&logoColor=white) |
-
 ## 🏆 GitHub Rankings
 
 <div align="center">
