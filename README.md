@@ -1,8 +1,11 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:38bdf8&height=180&section=header&text=Ezadin%20Badiru&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20%26%20Flutter%20Developer&descSize=18&descAlignY=60" alt="Ezadin Badiru banner" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:38bdf8&height=140&section=header" alt="" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=560&height=40&lines=Building+cross-platform+mobile+%26+web+apps;Exploring+AI+%26+cybersecurity;Based+in+Addis+Ababa,+Ethiopia" alt="Typing SVG" />
+<h1>Ezadin Badiru</h1>
+<h3>Full Stack &amp; Flutter Developer</h3>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=560&height=40&lines=Building+cross-platform+mobile+%26+web+apps;Exploring+AI+%26+cybersecurity;Based+in+Addis+Ababa,+Ethiopia" alt="Building cross-platform mobile and web apps | Exploring AI and cybersecurity | Based in Addis Ababa, Ethiopia" />
 
 <p>
   <a href="https://ezadin-badiru.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-38BDF8?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
@@ -28,15 +31,11 @@ I'm a full stack and Flutter developer who builds clean, user-friendly mobile an
 
 <div align="center">
 
-| Area | Technologies |
-| :--- | :--- |
-| **Mobile** | <img src="https://skillicons.dev/icons?i=flutter,dart" alt="Flutter, Dart"/> |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=react,vue,js,html,css" alt="React, Vue, JavaScript, HTML, CSS"/> |
-| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,python,fastapi" alt="Node.js, Python, FastAPI"/> |
-| **AI / ML** | <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,numpy" alt="TensorFlow, PyTorch, NumPy"/> |
-| **Databases** | <img src="https://skillicons.dev/icons?i=firebase,mongodb,postgres,mysql" alt="Firebase, MongoDB, PostgreSQL, MySQL"/> |
-| **Design** | <img src="https://skillicons.dev/icons?i=figma,xd,ps" alt="Figma, Adobe XD, Photoshop"/> |
-| **Tools** | <img src="https://skillicons.dev/icons?i=git,docker,postman,linux,ubuntu" alt="Git, Docker, Postman, Linux, Ubuntu"/> |
+<img src="https://skillicons.dev/icons?i=flutter,dart,react,vue,js,html,css,nodejs,python,fastapi,tensorflow,pytorch,numpy&perline=13" alt="Flutter, Dart, React, Vue, JavaScript, HTML, CSS, Node.js, Python, FastAPI, TensorFlow, PyTorch, NumPy"/>
+<br/>
+<img src="https://skillicons.dev/icons?i=firebase,mongodb,postgres,mysql,figma,xd,ps,git,docker,postman,linux,ubuntu&perline=13" alt="Firebase, MongoDB, PostgreSQL, MySQL, Figma, Adobe XD, Photoshop, Git, Docker, Postman, Linux, Ubuntu"/>
+
+<sub>Mobile · Frontend · Backend · AI/ML · Databases · Design · Dev Tools</sub>
 
 </div>
 
