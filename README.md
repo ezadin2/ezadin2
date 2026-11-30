@@ -54,7 +54,23 @@
 | ⭐ Stars (104 across 18 repos) | #275,036 | #78 |
 | 👥 Followers (460) | #22,790 | #24 |
 
-<sub>Ranks via [GitRanks](https://gitranks.com/profile/ezadin2). Updated Nov 30, 2026.</sub>
+<div align="center">
+
+🏅 **Global Rank: Legend 1** &nbsp;·&nbsp; 🎭 **Persona: Influencer** &nbsp;·&nbsp; 📈 **Top 15.7% of ranked profiles**
+
+| Top languages by stars | Stars |
+| ---------------------- | ----- |
+| 🟦 Dart | ⭐ 28 |
+| 🟨 JavaScript | ⭐ 12 |
+| 🟧 HTML | ⭐ 9 |
+
+<a href="https://gitranks.com/profile/ezadin2">
+  <img src="gitranks-overview.png" alt="My GitRanks overview: Legend 1 global rank, Influencer persona, top languages and own projects" width="80%"/>
+</a>
+
+</div>
+
+<sub>Ranks via [GitRanks](https://gitranks.com/profile/ezadin2). Updated Nov 30, 2026. The screenshot is a snapshot, while the badges above update automatically.</sub>
 
 ## 🔥 About Me
 
