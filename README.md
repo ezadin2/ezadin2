@@ -19,8 +19,8 @@ I'm a full stack and Flutter developer who builds clean, user-friendly mobile an
 
 - 📱 Cross-platform apps with **Flutter & Dart**, backed by **Firebase**
 - 🌐 Web apps with **React** and **Node.js / Python**
-- 🔐 Learning security and AI through hands-on projects
-- 📍 Addis Ababa, Ethiopia
+-  Learning security and AI through hands-on projects
+-  Addis Ababa, Ethiopia
 
 > *"What you do today can improve all of your tomorrows."*
 
