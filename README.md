@@ -80,10 +80,9 @@ I'm a full stack and Flutter developer who builds clean, user-friendly mobile an
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ezadin2&show_icons=true&theme=nord&hide_border=true&bg_color=1e293b&title_color=38bdf8&icon_color=38bdf8&text_color=f8fafc&include_all_commits=true&count_private=true" alt="GitHub Stats" height="180"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ezadin2&layout=compact&theme=nord&hide_border=true&bg_color=1e293b&title_color=38bdf8&text_color=f8fafc&langs_count=8" alt="Top Languages" height="180"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=ezadin2&show_icons=true&theme=nord&hide_border=true&bg_color=1e293b&title_color=38bdf8&icon_color=38bdf8&text_color=f8fafc&include_all_commits=true&cache_seconds=21600&v=1" alt="GitHub Stats" height="180"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ezadin2&layout=compact&theme=nord&hide_border=true&bg_color=1e293b&title_color=38bdf8&text_color=f8fafc&langs_count=8&cache_seconds=21600&v=1" alt="Top Languages" height="180"/>
 </div>
-
 ## 📫 Let's Connect
 
 I'm always open to learning, collaborating, and new opportunities. Reach out through my [portfolio](https://ezadin-badiru.vercel.app/), [LinkedIn](https://www.linkedin.com/in/ezadinbadru/), [email](mailto:ezadinbadru55@gmail.com), or [Telegram](https://t.me/Ezza_3).
