@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:38bdf8&height=200&section=header&text=Ezadin%20Badiru&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20and%20Flutter%20Developer&descSize=18&descAlignY=60&descAlign=50" alt="Ezadin Badiru - Full Stack and Flutter Developer" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=560&height=40&lines=Building+cross-platform+mobile+%26+web+apps;Exploring+AI+%26+cybersecurity;Based+in+Addis+Ababa,+Ethiopia" alt="Building cross-platform mobile and web apps | Exploring AI and cybersecurity | Based in Addis Ababa, Ethiopia" />
-
+ <img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" alt="Profile Banner" width="50%" style="max-width: 700px; border-radius: 12px; z-index: 1;"/>
 <p>
   <a href="https://ezadin-badiru.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-38BDF8?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/ezadinbadru/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
