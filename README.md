@@ -86,8 +86,10 @@ I'm a full stack and Flutter developer who builds clean, user-friendly mobile an
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ezadin2&show_icons=true&theme=nord&hide_border=true&bg_color=1e293b&title_color=38bdf8&icon_color=38bdf8&text_color=f8fafc&include_all_commits=true&cache_seconds=21600&v=1" alt="GitHub Stats" height="180"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ezadin2&layout=compact&theme=nord&hide_border=true&bg_color=1e293b&title_color=38bdf8&text_color=f8fafc&langs_count=8&cache_seconds=21600&v=1" alt="Top Languages" height="180"/>
+  <img src="https://raw.githubusercontent.com/ezadin2/ezadin2/main/profile-summary-card-output/nord_dark/0-profile-details.svg" alt="Profile details" width="49%"/>
+  <img src="https://raw.githubusercontent.com/ezadin2/ezadin2/main/profile-summary-card-output/nord_dark/3-stats.svg" alt="GitHub stats" width="49%"/>
+  <img src="https://raw.githubusercontent.com/ezadin2/ezadin2/main/profile-summary-card-output/nord_dark/1-repos-per-language.svg" alt="Top languages by repo" width="49%"/>
+  <img src="https://raw.githubusercontent.com/ezadin2/ezadin2/main/profile-summary-card-output/nord_dark/2-most-commit-language.svg" alt="Top languages by commits" width="49%"/>
 </div>
 📫 Let's Connect
 
