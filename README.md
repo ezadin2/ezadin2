@@ -9,13 +9,14 @@
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nftknight/nftknight/output/github-contribution-grid-snake-dark.svg">
     <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/nftknight/nftknight/output/github-contribution-grid-snake.svg">
   </picture>
- [![ezadin2 on GitRanks: stars rank #60 in Ethiopia · top 7%](https://gitranks.com/badge/user/ezadin2/rank.svg?scope=country&scheme=violet)](https://gitranks.com/profile/ezadin2/country)
+
 </div>
 <p>
   <a href="https://ezadin-badiru.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-38BDF8?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/ezadinbadru/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:ezadinbadru55@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://t.me/Ezza_3"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
+  [![ezadin2 on GitRanks: stars rank #60 in Ethiopia · top 7%](https://gitranks.com/badge/user/ezadin2/rank.svg?scope=country&scheme=violet)](https://gitranks.com/profile/ezadin2/country)
 </p>
 
 </div>
