@@ -19,9 +19,9 @@
 
 I'm a full stack and Flutter developer who builds clean, user-friendly mobile and web applications. I'm also deeply interested in **cybersecurity** and in how **machine learning** can make systems smarter and safer.
 
-- 📱 Building cross-platform apps with **Flutter & Dart**, backed by **Firebase**
-- 🌐 Developing web apps with **React**, **Node.js** and **Python**
-- 🔐 Learning security and AI through hands-on projects
+- Building cross-platform apps with **Flutter & Dart**, backed by **Firebase**
+- Developing web apps with **React**, **Node.js** and **Python**
+- Learning security and AI through hands-on projects
 - 📍 Based in Addis Ababa, Ethiopia
 
 > *"What you do today can improve all of your tomorrows."*
