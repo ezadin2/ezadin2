@@ -1,0 +1,125 @@
+{
+  "username": "ezadin2",
+  "name": "EZADIN",
+  "role": "Full Stack & Flutter Developer",
+  "location": "Addis Ababa, Ethiopia",
+  "about": [
+    {
+      "msg": "feat: Build cross-platform apps with Flutter & Dart",
+      "date": "Mobile development"
+    },
+    {
+      "msg": "feat: Develop web apps with React, Node.js & Python",
+      "date": "Web development"
+    },
+    {
+      "msg": "learn: Explore cybersecurity and machine learning",
+      "date": "Hands-on projects"
+    },
+    {
+      "msg": "init: Build clean, user-friendly applications",
+      "date": "Addis Ababa, Ethiopia"
+    }
+  ],
+  "stack": [
+    "Flutter",
+    "Dart",
+    "React",
+    "Vue.js",
+    "JavaScript",
+    "HTML5",
+    "CSS",
+    "Node.js",
+    "Python",
+    "FastAPI",
+    "TensorFlow",
+    "PyTorch",
+    "Firebase",
+    "MongoDB",
+    "Docker",
+    "GitHub"
+  ],
+  "projects": [
+    {
+      "name": "Data Privacy Compliance",
+      "url": "https://github.com/ezadin2/Group_19_cyber_Project",
+      "desc": "A modular cybersecurity toolkit for detecting, anonymizing, and auditing PII in structured datasets.",
+      "language": "Python",
+      "tags": [
+        "Python"
+      ]
+    },
+    {
+      "name": "Audio-player",
+      "url": "https://github.com/ezadin2/Audio-player",
+      "desc": "Public Dart repository.",
+      "language": "Dart",
+      "tags": [
+        "Dart"
+      ]
+    },
+    {
+      "name": "badges",
+      "url": "https://github.com/ezadin2/badges",
+      "desc": "Public JavaScript repository.",
+      "language": "JavaScript",
+      "tags": [
+        "JavaScript"
+      ]
+    },
+    {
+      "name": "ezadin2",
+      "url": "https://github.com/ezadin2/ezadin2",
+      "desc": "My GitHub profile and contribution cards.",
+      "language": "Markdown",
+      "tags": [
+        "Markdown"
+      ]
+    },
+    {
+      "name": "flutter-admin-web",
+      "url": "https://github.com/ezadin2/flutter-admin-web",
+      "desc": "Public Dart repository.",
+      "language": "Dart",
+      "tags": [
+        "Dart"
+      ]
+    },
+    {
+      "name": "Flutter E-commerce",
+      "url": "https://github.com/ezadin2/Flutter-E-commerce-App-with-Admin-Panel",
+      "desc": "E-commerce application with an admin panel for managing products, orders, and users.",
+      "language": "Makefile",
+      "tags": [
+        "Makefile"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "handle": "@ezadin2",
+      "url": "https://github.com/ezadin2",
+      "icon": "siGithub"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "Ezadin Badiru",
+      "url": "https://www.linkedin.com/in/ezadinbadru/",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Portfolio",
+      "handle": "ezadin-badiru",
+      "url": "https://ezadin-badiru.vercel.app/",
+      "icon": "siVercel"
+    },
+    {
+      "label": "Email",
+      "handle": "ezadinbadru55",
+      "url": "mailto:ezadinbadru55@gmail.com",
+      "icon": "siGmail"
+    }
+  ],
+  "avatar": "profile/avatar.jpg"
+}

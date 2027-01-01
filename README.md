@@ -1,92 +1,32 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:38bdf8&height=200&section=header&text=Ezadin%20Badiru&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20and%20Flutter%20Developer&descSize=18&descAlignY=60&descAlign=50" alt="Ezadin Badiru, Full Stack and Flutter Developer" width="100%"/>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" width="100%" alt="EZADIN - Full Stack &amp; Flutter Developer"></picture>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=560&height=40&lines=Building+cross-platform+mobile+%26+web+apps;Exploring+AI+%26+cybersecurity;Based+in+Addis+Ababa,+Ethiopia" alt="Building cross-platform mobile and web apps. Exploring AI and cybersecurity."/>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="About me, written as a git log"></picture>
 
-<p>
-  <a href="https://ezadin-badiru.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-38BDF8?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/ezadinbadru/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:ezadinbadru55@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://t.me/Ezza_3"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
-</p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Tech stack: Flutter, Dart, React, Vue.js, JavaScript, HTML5, CSS, Node.js, Python, FastAPI, TensorFlow, PyTorch, Firebase, MongoDB, Docker, GitHub"></picture>
 
-</div>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats as towers of blocks"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Most used languages, 100 squares"></picture>
 
-## 👋 About Me
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Contribution graph with my longest streak lit up"></picture>
 
-<img align="right" src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" alt="Developer animation" width="38%"/>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img src="profile/cards/projects-light.svg" width="100%" alt="Projects"></picture>
 
-I'm a full stack and Flutter developer who builds clean, user-friendly mobile and web applications. I'm also deeply interested in **cybersecurity** and in how **machine learning** can make systems smarter and safer.
+<a href="https://github.com/ezadin2/Group_19_cyber_Project"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img src="profile/cards/project-1-light.svg" width="49%" alt="Data Privacy Compliance: A modular cybersecurity toolkit for detecting, anonymizing, and auditing PII in structured datasets."></picture></a>
+<a href="https://github.com/ezadin2/Audio-player"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img src="profile/cards/project-2-light.svg" width="49%" alt="Audio-player: Public Dart repository."></picture></a>
 
-- Building cross-platform apps with **Flutter & Dart**
-- Developing web apps with **React**, **Node.js** and **Python**
-- Learning security and AI through hands-on projects
-- 📍 Based in Addis Ababa, Ethiopia
+<a href="https://github.com/ezadin2/badges"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img src="profile/cards/project-3-light.svg" width="49%" alt="badges: Public JavaScript repository."></picture></a>
+<a href="https://github.com/ezadin2/ezadin2"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><img src="profile/cards/project-4-light.svg" width="49%" alt="ezadin2: My GitHub profile and contribution cards."></picture></a>
 
-> *"What you do today can improve all of your tomorrows."*
+<a href="https://github.com/ezadin2/flutter-admin-web"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-5-dark.svg"><img src="profile/cards/project-5-light.svg" width="49%" alt="flutter-admin-web: Public Dart repository."></picture></a>
+<a href="https://github.com/ezadin2/Flutter-E-commerce-App-with-Admin-Panel"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-6-dark.svg"><img src="profile/cards/project-6-light.svg" width="49%" alt="Flutter E-commerce: E-commerce application with an admin panel for managing products, orders, and users."></picture></a>
 
-<br clear="right"/>
+<a href="https://github.com/ezadin2"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg"><img src="profile/cards/link-1-light.svg" width="23%" alt="GitHub: @ezadin2"></picture></a>
+<a href="https://www.linkedin.com/in/ezadinbadru/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg"><img src="profile/cards/link-2-light.svg" width="23%" alt="LinkedIn: Ezadin Badiru"></picture></a>
+<a href="https://ezadin-badiru.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg"><img src="profile/cards/link-3-light.svg" width="23%" alt="Portfolio: ezadin-badiru"></picture></a>
+<a href="mailto:ezadinbadru55@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg"><img src="profile/cards/link-4-light.svg" width="23%" alt="Email: ezadinbadru55"></picture></a>
 
-## 🛠 Tech Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=flutter,dart,react,vue,js,html,css,nodejs,python,fastapi,tensorflow,pytorch&perline=12" alt="Flutter, Dart, React, Vue, JavaScript, HTML, CSS, Node.js, Python, FastAPI, TensorFlow, PyTorch"/>
-<br/>
-<img src="https://skillicons.dev/icons?i=firebase,mongodb,postgres,mysql,figma,xd,ps,git,docker,postman,linux,ubuntu&perline=12" alt="Firebase, MongoDB, PostgreSQL, MySQL, Figma, Adobe XD, Photoshop, Git, Docker, Postman, Linux, Ubuntu"/>
-
-<sub>Mobile · Frontend · Backend · AI/ML · Databases · Design · Dev Tools</sub>
-
-</div>
-
-## 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/ezadin2/ezadin2/main/profile-summary-card-output/nord_dark/0-profile-details.svg" alt="Profile details" width="98%"/>
-  <img src="https://raw.githubusercontent.com/ezadin2/ezadin2/main/profile-summary-card-output/nord_dark/1-repos-per-language.svg" alt="Top languages by repository" width="32%"/>
-  <img src="https://raw.githubusercontent.com/ezadin2/ezadin2/main/profile-summary-card-output/nord_dark/2-most-commit-language.svg" alt="Top languages by commit" width="32%"/>
-  <img src="https://raw.githubusercontent.com/ezadin2/ezadin2/main/profile-summary-card-output/nord_dark/3-stats.svg" alt="GitHub stats" width="32%"/>
-</div>
-
-## 🏆 GitHub Rankings
-
-<div align="center">
-
-<a href="https://gitranks.com/profile/ezadin2">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://gitranks.com/badge/user/ezadin2/profile-card.svg?theme=dark">
-    <img src="https://gitranks.com/badge/user/ezadin2/profile-card.svg?theme=light" alt="ezadin2 on GitRanks"/>
-  </picture>
-</a>
-
-| | 🌍 Worldwide | 🇪🇹 Ethiopia |
-| :--- | :---: | :---: |
-| ⭐ **Stars** (104 across 18 repos) | #275,036 | #78 |
-| 👥 **Followers** (460) | #22,790 | #24 |
-
-<sub>Data from <a href="https://gitranks.com/profile/ezadin2">GitRanks</a> as of Nov 30, 2026</sub>
-
-</div>
-
-## 🐍 Contribution Snake
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ezadin2/ezadin2/output/github-contribution-grid-snake-dark.svg">
-    <img src="https://raw.githubusercontent.com/ezadin2/ezadin2/output/github-contribution-grid-snake.svg" alt="Snake eating my contribution graph" width="100%"/>
-  </picture>
-</div>
-
-## 📫 Let's Connect
-
-I'm always open to learning, collaborating and new opportunities. Reach out through any of the links at the top.
-
-<div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=ezadin2&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views"/>
-<img src="https://img.shields.io/github/followers/ezadin2?label=Followers&style=social" alt="GitHub followers"/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:38bdf8,100:0f172a&height=90&section=footer" alt="" width="100%"/>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img src="profile/cards/footer-light.svg" width="100%" alt="git push origin main. Everything up-to-date"></picture>
 
 </div>
