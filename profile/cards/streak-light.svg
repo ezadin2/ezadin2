@@ -17,7 +17,7 @@ text{font-family:JB,"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
 @keyframes flip{0%{opacity:0;transform:scaleX(0)}5%{opacity:1;transform:scaleX(1)}86%{opacity:1;transform:scaleX(1)}93%,100%{opacity:0;transform:scaleX(0)}}
 @keyframes draw{0%{transform:scaleY(0)}16%{transform:scaleY(1)}86%{transform:scaleY(1);opacity:1}93%,100%{transform:scaleY(1);opacity:0}}
 @keyframes sweep{0%,14%{transform:translateX(-200px);opacity:0}16%{opacity:1}34%{transform:translateX(900px);opacity:1}36%,100%{transform:translateX(900px);opacity:0}}
-.d0{animation-delay:0s}.d16{animation-delay:0.8s}.d24{animation-delay:1.2s}.d32{animation-delay:1.6s}.d40{animation-delay:2s}.d50{animation-delay:2.5s}.d61{animation-delay:3.05s}.d71{animation-delay:3.55s}.d81{animation-delay:4.05s}.d91{animation-delay:4.55s}.d102{animation-delay:5.1s}.d112{animation-delay:5.6s}
+.d0{animation-delay:0s}.d16{animation-delay:0.8s}.d24{animation-delay:1.2s}.d32{animation-delay:1.6s}.d40{animation-delay:2s}.d54{animation-delay:2.7s}.d69{animation-delay:3.45s}.d83{animation-delay:4.15s}.d98{animation-delay:4.9s}.d112{animation-delay:5.6s}
 @media (prefers-reduced-motion:reduce){.fade,.pop,.drop,.flip,.draw,.sweep{animation:none!important}.sweep{opacity:0}}</style>
 <defs></defs>
 <rect x=".75" y=".75" width="1278.5" height="320.5" rx="16" class="bg bd"/>
@@ -338,21 +338,21 @@ text{font-family:JB,"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
 <text x="788" y="78" font-size="12" class="t2">Nov</text>
 <rect x="788" y="92" width="14" height="14" rx="3" class="s0"/>
 <rect x="788" y="109" width="14" height="14" rx="3" class="s6"/>
-<rect x="788" y="126" width="14" height="14" rx="3" class="s6"/>
+<rect x="788" y="126" width="14" height="14" rx="3" class="s4"/>
 <rect x="788" y="143" width="14" height="14" rx="3" class="s3"/>
 <rect x="788" y="160" width="14" height="14" rx="3" class="s4"/>
 <rect x="788" y="177" width="14" height="14" rx="3" class="s3"/>
 <rect x="788" y="194" width="14" height="14" rx="3" class="s0"/>
-<rect x="805" y="92" width="14" height="14" rx="3" class="s1"/>
+<rect x="805" y="92" width="14" height="14" rx="3" class="s0"/>
 <rect x="805" y="109" width="14" height="14" rx="3" class="s6"/>
 <rect x="805" y="126" width="14" height="14" rx="3" class="s0"/>
 <rect x="805" y="143" width="14" height="14" rx="3" class="s0"/>
 <rect x="805" y="160" width="14" height="14" rx="3" class="s0"/>
-<rect x="805" y="177" width="14" height="14" rx="3" class="s6"/>
+<rect x="805" y="177" width="14" height="14" rx="3" class="s4"/>
 <rect x="805" y="194" width="14" height="14" rx="3" class="s1"/>
-<rect x="822" y="92" width="14" height="14" rx="3" class="s1"/>
+<rect x="822" y="92" width="14" height="14" rx="3" class="s0"/>
 <rect x="822" y="109" width="14" height="14" rx="3" class="s3"/>
-<rect x="822" y="126" width="14" height="14" rx="3" class="s1"/>
+<rect x="822" y="126" width="14" height="14" rx="3" class="s0"/>
 <rect x="822" y="143" width="14" height="14" rx="3" class="s1"/>
 <rect x="822" y="160" width="14" height="14" rx="3" class="s1"/>
 <rect x="822" y="177" width="14" height="14" rx="3" class="s1"/>
@@ -364,7 +364,7 @@ text{font-family:JB,"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
 <rect x="839" y="160" width="14" height="14" rx="3" class="s1"/>
 <rect x="839" y="177" width="14" height="14" rx="3" class="s3"/>
 <rect x="839" y="194" width="14" height="14" rx="3" class="s0"/>
-<rect x="856" y="92" width="14" height="14" rx="3" class="s1"/>
+<rect x="856" y="92" width="14" height="14" rx="3" class="s0"/>
 <rect x="856" y="109" width="14" height="14" rx="3" class="s3"/>
 <rect x="856" y="126" width="14" height="14" rx="3" class="s0"/>
 <rect x="856" y="143" width="14" height="14" rx="3" class="s0"/>
@@ -376,8 +376,8 @@ text{font-family:JB,"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
 <rect x="873" y="109" width="14" height="14" rx="3" class="s0"/>
 <rect x="873" y="126" width="14" height="14" rx="3" class="s0"/>
 <rect x="873" y="143" width="14" height="14" rx="3" class="s1"/>
-<rect x="873" y="160" width="14" height="14" rx="3" class="s4"/>
-<rect x="873" y="177" width="14" height="14" rx="3" class="s6"/>
+<rect x="873" y="160" width="14" height="14" rx="3" class="s3"/>
+<rect x="873" y="177" width="14" height="14" rx="3" class="s4"/>
 <rect x="873" y="194" width="14" height="14" rx="3" class="s6"/>
 <rect x="890" y="92" width="14" height="14" rx="3" class="s1"/>
 <rect x="890" y="109" width="14" height="14" rx="3" class="s1"/>
@@ -389,9 +389,9 @@ text{font-family:JB,"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
 <rect x="907" y="92" width="14" height="14" rx="3" class="s0"/>
 <rect x="907" y="109" width="14" height="14" rx="3" class="s1"/>
 <rect x="907" y="126" width="14" height="14" rx="3" class="s1"/>
-<rect x="907" y="143" width="14" height="14" rx="3" class="s4"/>
+<rect x="907" y="143" width="14" height="14" rx="3" class="s3"/>
 <rect x="907" y="160" width="14" height="14" rx="3" class="s3"/>
-<rect x="907" y="177" width="14" height="14" rx="3" class="s4"/>
+<rect x="907" y="177" width="14" height="14" rx="3" class="s3"/>
 <rect x="907" y="194" width="14" height="14" rx="3" class="s6"/>
 <rect x="924" y="92" width="14" height="14" rx="3" class="s0"/>
 <rect x="924" y="109" width="14" height="14" rx="3" class="s1"/>
@@ -399,14 +399,12 @@ text{font-family:JB,"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
 <rect x="924" y="143" width="14" height="14" rx="3" class="s0"/>
 <rect x="924" y="160" width="14" height="14" rx="3" class="s0"/>
 <rect x="924" y="177" width="14" height="14" rx="3" class="s1"/>
-<rect x="804" y="176" width="16" height="16" rx="3" class="s5 pop d40" stroke="#1E0B0C" stroke-width="1.5"/>
-<rect x="804" y="193" width="16" height="16" rx="3" class="s5 pop d50" stroke="#1E0B0C" stroke-width="1.5"/>
-<rect x="821" y="91" width="16" height="16" rx="3" class="s5 pop d61" stroke="#1E0B0C" stroke-width="1.5"/>
-<rect x="821" y="108" width="16" height="16" rx="3" class="s5 pop d71" stroke="#1E0B0C" stroke-width="1.5"/>
-<rect x="821" y="125" width="16" height="16" rx="3" class="s5 pop d81" stroke="#1E0B0C" stroke-width="1.5"/>
-<rect x="821" y="142" width="16" height="16" rx="3" class="s5 pop d91" stroke="#1E0B0C" stroke-width="1.5"/>
-<rect x="821" y="159" width="16" height="16" rx="3" class="s5 pop d102" stroke="#1E0B0C" stroke-width="1.5"/>
-<rect x="821" y="176" width="16" height="16" rx="3" class="s5 pop d112" stroke="#1E0B0C" stroke-width="1.5"/>
+<rect x="872" y="142" width="16" height="16" rx="3" class="s5 pop d40" stroke="#1E0B0C" stroke-width="1.5"/>
+<rect x="872" y="159" width="16" height="16" rx="3" class="s5 pop d54" stroke="#1E0B0C" stroke-width="1.5"/>
+<rect x="872" y="176" width="16" height="16" rx="3" class="s5 pop d69" stroke="#1E0B0C" stroke-width="1.5"/>
+<rect x="872" y="193" width="16" height="16" rx="3" class="s5 pop d83" stroke="#1E0B0C" stroke-width="1.5"/>
+<rect x="889" y="91" width="16" height="16" rx="3" class="s5 pop d98" stroke="#1E0B0C" stroke-width="1.5"/>
+<rect x="889" y="108" width="16" height="16" rx="3" class="s5 pop d112" stroke="#1E0B0C" stroke-width="1.5"/>
 <text x="761" y="241" font-size="12" class="t2">Less</text>
 <rect x="803" y="230" width="14" height="14" rx="3" class="s0"/>
 <rect x="823" y="230" width="14" height="14" rx="3" class="s1"/>
@@ -415,13 +413,13 @@ text{font-family:JB,"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
 <rect x="883" y="230" width="14" height="14" rx="3" class="s6"/>
 <text x="909" y="241" font-size="12" class="t2">More</text>
 <text x="40" y="241" font-size="12" class="t2">outlined squares = longest streak</text>
-<text x="990" y="98" font-size="34" font-weight="700" class="ac fade d16">1,040</text>
+<text x="990" y="98" font-size="34" font-weight="700" class="ac fade d16">1,041</text>
 <text x="990" y="122" font-size="14" class="tx fade d16">total contributions</text>
 <text x="990" y="141" font-size="12" class="t2 fade d16">last 12 months</text>
 <text x="990" y="174" font-size="34" font-weight="700" class="ac fade d24">1</text>
 <text x="990" y="198" font-size="14" class="tx fade d24">current streak (days)</text>
 <text x="990" y="217" font-size="12" class="t2 fade d24">Jan 1, 2027 - Jan 1, 2027</text>
-<text x="990" y="250" font-size="34" font-weight="700" class="ac fade d32">8</text>
+<text x="990" y="250" font-size="34" font-weight="700" class="ac fade d32">6</text>
 <text x="990" y="274" font-size="14" class="tx fade d32">longest streak (days)</text>
-<text x="990" y="293" font-size="12" class="t2 fade d32">Nov 13, 2026 - Nov 20, 2026</text>
+<text x="990" y="293" font-size="12" class="t2 fade d32">Dec 9, 2026 - Dec 14, 2026</text>
 </svg>

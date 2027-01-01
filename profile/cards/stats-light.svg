@@ -17,7 +17,7 @@ text{font-family:JB,"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
 @keyframes flip{0%{opacity:0;transform:scaleX(0)}5%{opacity:1;transform:scaleX(1)}86%{opacity:1;transform:scaleX(1)}93%,100%{opacity:0;transform:scaleX(0)}}
 @keyframes draw{0%{transform:scaleY(0)}16%{transform:scaleY(1)}86%{transform:scaleY(1);opacity:1}93%,100%{transform:scaleY(1);opacity:0}}
 @keyframes sweep{0%,14%{transform:translateX(-200px);opacity:0}16%{opacity:1}34%{transform:translateX(900px);opacity:1}36%,100%{transform:translateX(900px);opacity:0}}
-.d0{animation-delay:0s}.d6{animation-delay:0.3s}.d7{animation-delay:0.35s}.d9{animation-delay:0.45s}.d10{animation-delay:0.5s}.d12{animation-delay:0.6s}.d13{animation-delay:0.65s}.d14{animation-delay:0.7s}.d15{animation-delay:0.75s}.d16{animation-delay:0.8s}.d17{animation-delay:0.85s}.d19{animation-delay:0.95s}.d20{animation-delay:1s}.d21{animation-delay:1.05s}.d22{animation-delay:1.1s}.d23{animation-delay:1.15s}.d24{animation-delay:1.2s}.d25{animation-delay:1.25s}.d26{animation-delay:1.3s}.d28{animation-delay:1.4s}.d29{animation-delay:1.45s}.d33{animation-delay:1.65s}.d35{animation-delay:1.75s}
+.d0{animation-delay:0s}.d6{animation-delay:0.3s}.d7{animation-delay:0.35s}.d9{animation-delay:0.45s}.d10{animation-delay:0.5s}.d12{animation-delay:0.6s}.d13{animation-delay:0.65s}.d14{animation-delay:0.7s}.d15{animation-delay:0.75s}.d18{animation-delay:0.9s}.d19{animation-delay:0.95s}.d20{animation-delay:1s}.d21{animation-delay:1.05s}.d22{animation-delay:1.1s}.d23{animation-delay:1.15s}.d24{animation-delay:1.2s}.d25{animation-delay:1.25s}.d26{animation-delay:1.3s}.d28{animation-delay:1.4s}.d29{animation-delay:1.45s}.d33{animation-delay:1.65s}.d35{animation-delay:1.75s}
 @media (prefers-reduced-motion:reduce){.fade,.pop,.drop,.flip,.draw,.sweep{animation:none!important}.sweep{opacity:0}}</style>
 <defs></defs>
 <rect x=".75" y=".75" width="628.5" height="338.5" rx="16" class="bg bd"/>
@@ -28,16 +28,9 @@ text{font-family:JB,"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
 <rect x="68.8" y="196" width="46" height="15" rx="3" class="s3 drop d10"/>
 <rect x="68.8" y="177" width="46" height="15" rx="3" class="s3 drop d12"/>
 <rect x="68.8" y="158" width="46" height="15" rx="3" class="s4 drop d13"/>
-<rect x="68.8" y="139" width="46" height="15" rx="3" class="s4 drop d14"/>
-<rect x="68.8" y="120" width="46" height="15" rx="3" class="s5 drop d16"/>
-<rect x="68.8" y="101" width="46" height="15" rx="3" class="s5 drop d17"/>
-<text x="91.8" y="89" font-size="20" font-weight="700" text-anchor="middle" class="tx fade d23">670</text>
+<text x="91.8" y="146" font-size="20" font-weight="700" text-anchor="middle" class="tx fade d18">60</text>
 <text x="91.8" y="296" font-size="15" text-anchor="middle" class="t2">commits</text>
-<rect x="180.4" y="253" width="46" height="15" rx="3" class="s2 drop d10"/>
-<rect x="180.4" y="234" width="46" height="15" rx="3" class="s2 drop d12"/>
-<rect x="180.4" y="215" width="46" height="15" rx="3" class="s2 drop d13"/>
-<rect x="180.4" y="196" width="46" height="15" rx="3" class="s3 drop d15"/>
-<text x="203.4" y="184" font-size="20" font-weight="700" text-anchor="middle" class="tx fade d20">11</text>
+<text x="203.4" y="260" font-size="20" font-weight="700" text-anchor="middle" class="tx fade d14">0</text>
 <text x="203.4" y="296" font-size="15" text-anchor="middle" class="t2">PRs</text>
 <rect x="292" y="253" width="46" height="15" rx="3" class="s2 drop d15"/>
 <text x="315" y="241" font-size="20" font-weight="700" text-anchor="middle" class="tx fade d20">1</text>
