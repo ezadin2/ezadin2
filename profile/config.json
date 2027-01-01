@@ -41,57 +41,110 @@
   ],
   "projects": [
     {
-      "name": "Data Privacy Compliance",
-      "url": "https://github.com/ezadin2/Group_19_cyber_Project",
-      "desc": "A modular cybersecurity toolkit for detecting, anonymizing, and auditing PII in structured datasets.",
+      "name": "ProShop",
+      "url": "https://github.com/ezadin2/proshop-demo",
+      "desc": "E-commerce platform with product listings, cart management, and secure checkout.",
+      "language": "React.js",
+      "tags": [
+        "MongoDB",
+        "Node.js",
+        "Express.js"
+      ]
+    },
+    {
+      "name": "Hasset Delivery",
+      "url": "https://hasset-delivery-front-end-side.onrender.com/",
+      "desc": "Ethiopian delivery platform with booking, real-time tracking, admin analytics, and driver operations.",
+      "language": "React.js",
+      "tags": [
+        "TypeScript",
+        "Node.js",
+        "Tailwind CSS"
+      ]
+    },
+    {
+      "name": "Dina Mart",
+      "url": "https://adminpanel-bx43q6fid-ezadin-badrus-projects.vercel.app/",
+      "desc": "Cross-platform shopping with Firebase authentication, browsing, cart management, and orders.",
+      "language": "Flutter",
+      "tags": [
+        "Firebase",
+        "Node.js",
+        "MongoDB"
+      ]
+    },
+    {
+      "name": "Privacy Checker",
+      "url": "https://github.com/ezadin2",
+      "desc": "Streamlit tool for PII scanning, anonymization, NLP detection, and privacy compliance scoring.",
       "language": "Python",
       "tags": [
-        "Python"
+        "Streamlit",
+        "NLP",
+        "Pandas"
       ]
     },
     {
-      "name": "Audio-player",
+      "name": "Audio Application",
       "url": "https://github.com/ezadin2/Audio-player",
-      "desc": "Public Dart repository.",
-      "language": "Dart",
+      "desc": "Audio mobile application with sound features, modern UI, and responsive state management.",
+      "language": "Flutter",
       "tags": [
-        "Dart"
+        "Firebase",
+        "Dart",
+        "State Management"
       ]
     },
     {
-      "name": "badges",
-      "url": "https://github.com/ezadin2/badges",
-      "desc": "Public JavaScript repository.",
-      "language": "JavaScript",
+      "name": "Chat Application",
+      "url": "https://nextjs-setup-gilt.vercel.app/",
+      "desc": "Real-time chat with a modern interface, user messaging, and responsive design.",
+      "language": "Next.js",
       "tags": [
+        "Node.js",
+        "Socket.io",
+        "Tailwind CSS"
+      ]
+    },
+    {
+      "name": "FaydaRent",
+      "url": "https://techxpert-rental-market-place.vercel.app/",
+      "desc": "Ethiopian rental marketplace for homes, vehicles, and equipment from verified owners.",
+      "language": "React.js",
+      "tags": [
+        "TypeScript",
+        "Tailwind CSS",
+        "Node.js"
+      ]
+    },
+    {
+      "name": "Al-Qur'an Al-Kareem",
+      "url": "https://my-quran.onrender.com/",
+      "desc": "Quran study companion with 114 surahs, translations, recitations, prayer times, and bookmarks.",
+      "language": "React.js",
+      "tags": [
+        "Tailwind CSS",
+        "REST API"
+      ]
+    },
+    {
+      "name": "QemerTech",
+      "url": "https://qemer-final-project.vercel.app/",
+      "desc": "Tech education platform with web, AI, and mobile courses, instructors, and student sign-up.",
+      "language": "React.js",
+      "tags": [
+        "Tailwind CSS",
+        "Node.js"
+      ]
+    },
+    {
+      "name": "Socialbook",
+      "url": "https://ezadin2.github.io/qemer_tech_project_facebookpage/",
+      "desc": "Facebook-style social page with stories, feed, events, friends sidebar, and chat list.",
+      "language": "HTML",
+      "tags": [
+        "CSS",
         "JavaScript"
-      ]
-    },
-    {
-      "name": "ezadin2",
-      "url": "https://github.com/ezadin2/ezadin2",
-      "desc": "My GitHub profile and contribution cards.",
-      "language": "Markdown",
-      "tags": [
-        "Markdown"
-      ]
-    },
-    {
-      "name": "flutter-admin-web",
-      "url": "https://github.com/ezadin2/flutter-admin-web",
-      "desc": "Public Dart repository.",
-      "language": "Dart",
-      "tags": [
-        "Dart"
-      ]
-    },
-    {
-      "name": "Flutter E-commerce",
-      "url": "https://github.com/ezadin2/Flutter-E-commerce-App-with-Admin-Panel",
-      "desc": "E-commerce application with an admin panel for managing products, orders, and users.",
-      "language": "Makefile",
-      "tags": [
-        "Makefile"
       ]
     }
   ],

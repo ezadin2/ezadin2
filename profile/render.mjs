@@ -615,7 +615,7 @@ const builders = [
   ['header', header], ['about', about], ['stack', stack], ['stats', stats], ['languages', languages],
   ['streak', streak], ['projects', projectsHead], ['footer', footer]
 ];
-cfg.projects.slice(0, 6).forEach((p, i) => builders.push([`project-${i + 1}`, (t) => project(t, p, i)]));
+cfg.projects.forEach((p, i) => builders.push([`project-${i + 1}`, (t) => project(t, p, i)]));
 cfg.links.slice(0, 4).forEach((l, i) => builders.push([`link-${i + 1}`, (t) => link(t, l, i)]));
 
 let totalBytes = 0;
@@ -642,7 +642,7 @@ L.push(pic('stats', { w: '49%', alt: 'GitHub stats as towers of blocks' }));
 L.push(pic('languages', { w: '49%', alt: 'Most used languages, 100 squares' }), '');
 L.push(pic('streak', { alt: 'Contribution graph with my longest streak lit up' }), '');
 L.push(pic('projects', { alt: 'Projects' }), '');
-cfg.projects.slice(0, 6).forEach((p, i) => {
+cfg.projects.forEach((p, i) => {
   L.push(pic(`project-${i + 1}`, { w: '49%', alt: `${p.name}: ${p.desc}`, href: p.url }));
   if (i % 2 === 1) L.push('');
 });
