@@ -23,7 +23,6 @@ text{font-family:JB,"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
 <rect x=".75" y=".75" width="1278.5" height="320.5" rx="16" class="bg bd"/>
 <text x="40" y="46" font-size="18" font-weight="700" class="tx">~/streak</text>
 <text x="40" y="78" font-size="12" class="t2">Jan</text>
-<rect x="40" y="177" width="14" height="14" rx="3" class="s0"/>
 <rect x="40" y="194" width="14" height="14" rx="3" class="s0"/>
 <rect x="57" y="92" width="14" height="14" rx="3" class="s0"/>
 <rect x="57" y="109" width="14" height="14" rx="3" class="s0"/>
@@ -399,6 +398,7 @@ text{font-family:JB,"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
 <rect x="924" y="143" width="14" height="14" rx="3" class="s0"/>
 <rect x="924" y="160" width="14" height="14" rx="3" class="s0"/>
 <rect x="924" y="177" width="14" height="14" rx="3" class="s1"/>
+<rect x="924" y="194" width="14" height="14" rx="3" class="s0"/>
 <rect x="872" y="142" width="16" height="16" rx="3" class="s5 pop d40" stroke="#FBF3EC" stroke-width="1.5"/>
 <rect x="872" y="159" width="16" height="16" rx="3" class="s5 pop d54" stroke="#FBF3EC" stroke-width="1.5"/>
 <rect x="872" y="176" width="16" height="16" rx="3" class="s5 pop d69" stroke="#FBF3EC" stroke-width="1.5"/>
